@@ -1,5 +1,5 @@
 context:
-  version: "0.9.0"
+  version: "0.9.1"
 
 package:
   name: "stare-atlas"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/stare/stare-${{ version }}.tar.gz
-  sha256: bdbae453fced7bd8b71506c50a18e108cfe2624f620af60db9e1f47e8e0400e4
+  sha256: 770fdc121b30729209c20727069a6f2f45b74763b4a24079892a6b212cf20f4c
 
 build:
   noarch: python
